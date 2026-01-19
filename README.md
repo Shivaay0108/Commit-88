@@ -1,1 +1,6 @@
 # Commit-88
+
+base Guild Role
+...
+base Guild
+...
